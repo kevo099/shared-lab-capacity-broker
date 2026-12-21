@@ -1,10 +1,12 @@
 # Shared Lab Capacity Broker
 
-Shared Lab Capacity Broker is a deterministic, read-only answer to a practical
-question: **which reviewed lab environments can coexist now, and which
-pre-approved workloads would have to donate capacity for another lab to fit?**
+Shared Lab Capacity Broker answers one question: **which lab environments can
+run at the same time, and what has to stop first to make room?** It reads, plans
+and shows. It never starts or stops anything.
 
-Version 0.1 includes a polished operations dashboard, pure capacity planner,
+![Dashboard with invented data: two nodes, their free memory, and which lab environments can start](docs/images/dashboard.png)
+
+Version 0.1 includes an operations dashboard, pure capacity planner,
 strict public schemas, fictional examples, a credential-side read-only
 collector, and a credential-free live snapshot mode. It has no reservation
 writer, approval endpoint, database, executor, or infrastructure mutation
