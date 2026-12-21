@@ -238,6 +238,7 @@ section + section { margin-top: 2rem; }
   display: flex;
   align-items: center;
   gap: 1rem;
+  margin-bottom: 2rem;
   padding: 1rem 1.15rem;
   border: 1px solid #225786;
   border-left: 4px solid var(--blue);
